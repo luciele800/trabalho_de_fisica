@@ -1,0 +1,797 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f8f8f5;
+    color: #222;
+    line-height: 1.6;
+}
+
+
+/* =========================
+   CABEÇALHO
+========================= */
+
+.topo {
+    width: 100%;
+    padding: 20px 7%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background: #ffffff;
+
+    border-bottom: 1px solid #e8e8e8;
+
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 18px;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: #444;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #6757d9;
+}
+
+
+/* =========================
+   HERO
+========================= */
+
+.hero {
+    min-height: 650px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 80px 10%;
+
+    background:
+        radial-gradient(
+            circle at 80% 40%,
+            #e8e4ff,
+            transparent 35%
+        );
+}
+
+.hero-texto {
+    max-width: 600px;
+}
+
+.etiqueta {
+    color: #6757d9;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 6vw, 76px);
+    line-height: 1.05;
+    margin: 20px 0;
+}
+
+.hero h1 span {
+    color: #6757d9;
+}
+
+.hero p {
+    color: #666;
+    max-width: 520px;
+    margin-bottom: 30px;
+}
+
+.botao {
+    display: inline-block;
+
+    padding: 13px 22px;
+
+    border-radius: 30px;
+
+    background: #6757d9;
+    color: white;
+
+    text-decoration: none;
+    border: none;
+
+    cursor: pointer;
+
+    font-weight: bold;
+}
+
+.botao:hover {
+    transform: translateY(-2px);
+}
+
+
+/* =========================
+   OLHO DECORATIVO
+========================= */
+
+.olho-decorativo {
+    width: 350px;
+    height: 350px;
+
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.circulo-olho {
+    width: 260px;
+    height: 180px;
+
+    border-radius: 50%;
+
+    border: 5px solid #222;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    transform: rotate(-10deg);
+
+    background: white;
+}
+
+.pupila {
+    width: 75px;
+    height: 75px;
+
+    background: #222;
+
+    border-radius: 50%;
+}
+
+.raio {
+    position: absolute;
+
+    width: 150px;
+    height: 3px;
+
+    background: #6757d9;
+
+    right: 0;
+
+    transform-origin: left;
+}
+
+.raio-1 {
+    top: 100px;
+    transform: rotate(15deg);
+}
+
+.raio-2 {
+    top: 170px;
+}
+
+.raio-3 {
+    top: 240px;
+    transform: rotate(-15deg);
+}
+
+
+/* =========================
+   EXPLICAÇÃO
+========================= */
+
+.explicacao {
+    padding: 100px 10%;
+
+    background: white;
+
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 70px;
+}
+
+.numero {
+    font-size: 12px;
+    color: #6757d9;
+    font-weight: bold;
+}
+
+.explicacao h2 {
+    font-size: 40px;
+    margin: 15px 0;
+}
+
+.explicacao p {
+    color: #666;
+}
+
+.cards {
+    display: grid;
+    gap: 15px;
+}
+
+.card {
+    padding: 25px;
+
+    border: 1px solid #e9e9e9;
+
+    border-radius: 15px;
+
+    background: #fafafa;
+}
+
+.icone {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.card h3 {
+    margin-bottom: 5px;
+}
+
+.card p {
+    font-size: 14px;
+}
+
+
+/* =========================
+   EXPERIMENTO
+========================= */
+
+.experimento {
+    padding: 100px 7%;
+}
+
+.titulo-secao {
+    text-align: center;
+
+    max-width: 650px;
+
+    margin: auto auto 50px;
+}
+
+.titulo-secao h2 {
+    font-size: 48px;
+    margin: 15px 0;
+}
+
+.titulo-secao p {
+    color: #666;
+}
+
+
+/* PAINEL */
+
+.painel-experimento {
+    max-width: 1200px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: 300px 1fr;
+
+    background: white;
+
+    border: 1px solid #e6e6e6;
+
+    border-radius: 20px;
+
+    overflow: hidden;
+
+    box-shadow: 0 20px 50px rgba(0,0,0,.05);
+}
+
+
+/* CONTROLES */
+
+.controles {
+    padding: 30px;
+
+    background: #f2f1ff;
+}
+
+.controles h3 {
+    margin-bottom: 5px;
+}
+
+.controles p {
+    color: #666;
+    font-size: 14px;
+
+    margin-bottom: 20px;
+}
+
+.valor-grau {
+    font-size: 42px;
+    font-weight: bold;
+
+    margin: 20px 0;
+}
+
+.valor-grau small {
+    font-size: 14px;
+    color: #777;
+}
+
+input[type="range"] {
+    width: 100%;
+    accent-color: #6757d9;
+}
+
+.escala {
+    display: flex;
+    justify-content: space-between;
+
+    font-size: 12px;
+
+    color: #777;
+
+    margin-top: 5px;
+}
+
+hr {
+    border: none;
+
+    border-top: 1px solid #ddd;
+
+    margin: 30px 0;
+}
+
+.botao-lente,
+.botao-cirurgia {
+    width: 100%;
+
+    padding: 12px;
+
+    border-radius: 10px;
+
+    cursor: pointer;
+
+    font-weight: bold;
+
+    margin-top: 10px;
+}
+
+.botao-lente {
+    background: white;
+    border: 1px solid #6757d9;
+    color: #6757d9;
+}
+
+.botao-cirurgia {
+    background: #222;
+    color: white;
+    border: none;
+}
+
+.legenda {
+    margin-top: 30px;
+
+    font-size: 12px;
+
+    color: #666;
+}
+
+.legenda div {
+    margin-bottom: 8px;
+}
+
+.bolinha {
+    display: inline-block;
+
+    width: 10px;
+    height: 10px;
+
+    border-radius: 50%;
+
+    margin-right: 5px;
+}
+
+.vermelha {
+    background: #e95d5d;
+}
+
+.verde {
+    background: #43a66a;
+}
+
+
+/* =========================
+   SIMULADOR
+========================= */
+
+.simulador {
+    padding: 30px;
+}
+
+.titulo-simulador {
+    text-align: center;
+
+    font-size: 12px;
+    font-weight: bold;
+
+    letter-spacing: 2px;
+
+    color: #6757d9;
+}
+
+.area-olho {
+    height: 400px;
+
+    position: relative;
+
+    overflow: hidden;
+
+    margin-top: 20px;
+}
+
+
+/* OLHO */
+
+.olho {
+    position: absolute;
+
+    width: 430px;
+    height: 250px;
+
+    right: 50px;
+    top: 70px;
+
+    border: 4px solid #222;
+
+    border-radius: 55% 45% 45% 55%;
+
+    background: white;
+}
+
+
+/* CORNEA */
+
+.cornea {
+    position: absolute;
+
+    left: -5px;
+    top: 50px;
+
+    width: 70px;
+    height: 150px;
+
+    border-radius: 50%;
+
+    border-left: 6px solid #6757d9;
+}
+
+
+/* RETINA */
+
+.retina {
+    position: absolute;
+
+    right: 20px;
+    top: 25px;
+
+    width: 5px;
+    height: 200px;
+
+    background: #6757d9;
+}
+
+
+/* LENTE */
+
+.lente {
+    position: absolute;
+
+    left: 110px;
+    top: 120px;
+
+    width: 20px;
+    height: 150px;
+
+    border: 4px solid #6757d9;
+
+    border-radius: 50%;
+
+    opacity: 0;
+
+    transition: .3s;
+}
+
+.lente.ativa {
+    opacity: 1;
+}
+
+
+/* RAIOS */
+
+.raio-luz {
+    position: absolute;
+
+    left: 0;
+
+    width: 300px;
+
+    height: 3px;
+
+    background: #6757d9;
+
+    transform-origin: left;
+
+    transition: .5s;
+}
+
+.luz-1 {
+    top: 150px;
+
+    transform: rotate(8deg);
+}
+
+.luz-2 {
+    top: 198px;
+
+    transform: rotate(0deg);
+}
+
+.luz-3 {
+    top: 245px;
+
+    transform: rotate(-8deg);
+}
+
+
+/* FOCO */
+
+.foco {
+    position: absolute;
+
+    width: 18px;
+    height: 18px;
+
+    border-radius: 50%;
+
+    background: #e95d5d;
+
+    right: 180px;
+    top: 190px;
+
+    box-shadow:
+        0 0 0 7px rgba(233,93,93,.15);
+
+    transition: .5s;
+}
+
+
+/* MENSAGEM */
+
+.mensagem {
+    padding: 20px;
+
+    margin-top: 10px;
+
+    background: #f7f7f7;
+
+    border-radius: 12px;
+
+    font-size: 14px;
+}
+
+.mensagem strong {
+    display: block;
+    margin-bottom: 5px;
+}
+
+
+/* =========================
+   CIRURGIA
+========================= */
+
+.cirurgia {
+    padding: 100px 10%;
+
+    background: #222;
+    color: white;
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 80px;
+
+    align-items: center;
+}
+
+.cirurgia-texto p {
+    color: #c8c8c8;
+
+    margin-top: 20px;
+}
+
+.cirurgia h2 {
+    font-size: 48px;
+
+    margin: 15px 0;
+}
+
+.comparacao {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 25px;
+}
+
+.lado {
+    text-align: center;
+
+    padding: 30px;
+
+    border: 1px solid #444;
+
+    border-radius: 15px;
+
+    width: 180px;
+}
+
+.lado span {
+    font-size: 12px;
+
+    letter-spacing: 2px;
+
+    color: #aaa;
+}
+
+.mini-olho {
+    font-size: 60px;
+
+    margin: 20px 0;
+}
+
+.lado p {
+    font-size: 13px;
+    color: #aaa;
+}
+
+.seta {
+    font-size: 30px;
+}
+
+
+/* =========================
+   DESAFIO
+========================= */
+
+.desafio {
+    padding: 100px 7%;
+
+    text-align: center;
+}
+
+.desafio-box {
+    max-width: 700px;
+
+    margin: auto;
+
+    padding: 60px 30px;
+
+    background: #eeecff;
+
+    border-radius: 25px;
+}
+
+.desafio h2 {
+    font-size: 40px;
+
+    margin: 15px 0;
+}
+
+.desafio p {
+    color: #666;
+
+    margin-bottom: 25px;
+}
+
+
+/* =========================
+   RODAPÉ
+========================= */
+
+footer {
+    padding: 40px;
+
+    text-align: center;
+
+    background: #111;
+
+    color: #aaa;
+
+    font-size: 13px;
+}
+
+
+/* =========================
+   CELULAR
+========================= */
+
+@media (max-width: 850px) {
+
+    nav {
+        display: none;
+    }
+
+    .hero {
+        flex-direction: column;
+
+        text-align: center;
+
+        gap: 50px;
+    }
+
+    .hero p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .explicacao {
+        grid-template-columns: 1fr;
+    }
+
+    .painel-experimento {
+        grid-template-columns: 1fr;
+    }
+
+    .cirurgia {
+        grid-template-columns: 1fr;
+    }
+
+    .olho-decorativo {
+        transform: scale(.8);
+    }
+
+}
+
+@media (max-width: 550px) {
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .titulo-secao h2 {
+        font-size: 35px;
+    }
+
+    .comparacao {
+        flex-direction: column;
+    }
+
+    .seta {
+        transform: rotate(90deg);
+    }
+
+    .olho {
+        transform: scale(.7);
+        transform-origin: right center;
+    }
+
+}

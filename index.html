@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>A Física da Visão</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="topo">
+        <div class="logo">👁️ A Física da Visão</div>
+
+        <nav>
+            <a href="#inicio">Início</a>
+            <a href="#experimento">Experimento</a>
+            <a href="#cirurgia">Cirurgia</a>
+        </nav>
+    </header>
+
+
+    <main>
+
+        <!-- INTRODUÇÃO -->
+        <section class="hero" id="inicio">
+
+            <div class="hero-texto">
+
+                <span class="etiqueta">FÍSICA NO NOSSO DIA A DIA</span>
+
+                <h1>
+                    E se a gente pudesse
+                    <span>enxergar a Física?</span>
+                </h1>
+
+                <p>
+                    A visão parece algo automático, mas por trás dela existe
+                    muita Física. A luz entra no olho, sofre refração e precisa
+                    chegar ao lugar certo para que a imagem fique nítida.
+                </p>
+
+                <a href="#experimento" class="botao">
+                    Testar o experimento ↓
+                </a>
+
+            </div>
+
+            <div class="olho-decorativo">
+                <div class="circulo-olho">
+                    <div class="pupila"></div>
+                </div>
+
+                <span class="raio raio-1"></span>
+                <span class="raio raio-2"></span>
+                <span class="raio raio-3"></span>
+            </div>
+
+        </section>
+
+
+        <!-- EXPLICAÇÃO -->
+        <section class="explicacao">
+
+            <div>
+                <span class="numero">01</span>
+
+                <h2>Primeiro, vamos entender a luz.</h2>
+
+                <p>
+                    Na óptica geométrica, podemos representar a luz por
+                    meio de raios luminosos. Quando esses raios atravessam
+                    uma lente, sua direção pode mudar.
+                </p>
+            </div>
+
+
+            <div class="cards">
+
+                <div class="card">
+                    <div class="icone">💡</div>
+                    <h3>Luz</h3>
+                    <p>
+                        A luz transporta a informação que permite formar
+                        uma imagem.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <div class="icone">🔎</div>
+                    <h3>Refração</h3>
+                    <p>
+                        É a mudança na direção da luz ao passar de um
+                        meio para outro.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <div class="icone">👁️</div>
+                    <h3>Foco</h3>
+                    <p>
+                        Para enxergar nitidamente, a imagem precisa ser
+                        formada sobre a retina.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- EXPERIMENTO -->
+        <section class="experimento" id="experimento">
+
+            <div class="titulo-secao">
+
+                <span class="etiqueta">EXPERIMENTO VIRTUAL</span>
+
+                <h2>Vamos brincar com o foco?</h2>
+
+                <p>
+                    Escolha um grau de miopia e observe o que acontece
+                    com os raios de luz.
+                </p>
+
+            </div>
+
+
+            <div class="painel-experimento">
+
+                <!-- CONTROLES -->
+
+                <aside class="controles">
+
+                    <h3>1. Escolha o grau</h3>
+
+                    <p>
+                        Mova o controle e observe a mudança.
+                    </p>
+
+                    <div class="valor-grau">
+                        <span id="grauValor">-2,00</span>
+                        <small>graus</small>
+                    </div>
+
+                    <input
+                        type="range"
+                        id="grau"
+                        min="0"
+                        max="5"
+                        step="0.25"
+                        value="2"
+                    >
+
+
+                    <div class="escala">
+                        <span>0</span>
+                        <span>-5</span>
+                    </div>
+
+
+                    <hr>
+
+
+                    <h3>2. Corrija a visão</h3>
+
+                    <button
+                        id="botaoLente"
+                        class="botao-lente"
+                    >
+                        👓 Colocar lente
+                    </button>
+
+
+                    <button
+                        id="botaoCirurgia"
+                        class="botao-cirurgia"
+                    >
+                        ✨ Ver depois da cirurgia
+                    </button>
+
+
+                    <div class="legenda">
+
+                        <div>
+                            <span class="bolinha vermelha"></span>
+                            Foco antes da retina
+                        </div>
+
+                        <div>
+                            <span class="bolinha verde"></span>
+                            Foco na retina
+                        </div>
+
+                    </div>
+
+                </aside>
+
+
+                <!-- SIMULADOR -->
+
+                <div class="simulador">
+
+                    <div class="titulo-simulador">
+                        <span id="estado">COM MIOPIA</span>
+                    </div>
+
+
+                    <div class="area-olho">
+
+                        <!-- raios -->
+
+                        <div class="raio-luz luz-1"></div>
+                        <div class="raio-luz luz-2"></div>
+                        <div class="raio-luz luz-3"></div>
+
+
+                        <!-- lente -->
+
+                        <div
+                            class="lente"
+                            id="lente"
+                        ></div>
+
+
+                        <!-- olho -->
+
+                        <div class="olho">
+
+                            <div class="cornea"></div>
+
+                            <div class="retina"></div>
+
+                            <div class="fundo-olho"></div>
+
+                        </div>
+
+
+                        <!-- foco -->
+
+                        <div
+                            class="foco"
+                            id="foco"
+                        ></div>
+
+                    </div>
+
+
+                    <div class="mensagem" id="mensagem">
+
+                        <strong>
+                            A imagem está sendo formada antes da retina.
+                        </strong>
+
+                        <p>
+                            Isso representa a miopia. Os raios de luz
+                            convergem antes de chegar à retina.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CIRURGIA -->
+
+        <section class="cirurgia" id="cirurgia">
+
+            <div class="cirurgia-texto">
+
+                <span class="etiqueta">ANTES × DEPOIS</span>
+
+                <h2>
+                    E onde entra a cirurgia?
+                </h2>
+
+                <p>
+                    Algumas cirurgias refrativas modificam a forma da
+                    córnea para alterar a maneira como a luz é refratada
+                    pelo olho.
+                </p>
+
+                <p>
+                    No nosso experimento, vamos representar essa mudança
+                    de forma simplificada: o objetivo é fazer com que
+                    os raios de luz cheguem ao foco correto.
+                </p>
+
+            </div>
+
+
+            <div class="comparacao">
+
+                <div class="lado antes">
+
+                    <span>ANTES</span>
+
+                    <div class="mini-olho">
+                        👁️
+                    </div>
+
+                    <p>
+                        Foco antes da retina
+                    </p>
+
+                </div>
+
+
+                <div class="seta">
+                    →
+                </div>
+
+
+                <div class="lado depois">
+
+                    <span>DEPOIS</span>
+
+                    <div class="mini-olho">
+                        👁️
+                    </div>
+
+                    <p>
+                        Foco na retina
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- DESAFIO -->
+
+        <section class="desafio">
+
+            <div class="desafio-box">
+
+                <span class="etiqueta">SEU DESAFIO</span>
+
+                <h2>
+                    Você consegue deixar a imagem nítida?
+                </h2>
+
+                <p>
+                    Escolha um grau e tente corrigir a visão usando
+                    a lente. Depois, compare com a simulação da
+                    correção feita na cirurgia.
+                </p>
+
+                <button
+                    onclick="reiniciarExperimento()"
+                    class="botao"
+                >
+                    ↻ Reiniciar experimento
+                </button>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+    <footer>
+
+        <p>
+            Projeto de Física — Óptica Geométrica
+        </p>
+
+        <p>
+            Feito para entender a Física presente na nossa visão.
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
